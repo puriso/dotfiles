@@ -2,6 +2,8 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+	<key>BackgroundAlpha</key>
+	<real>1</real>
 	<key>Font</key>
 	<data>
 	YnBsaXN0MDDUAQIDBAUGGBlYJHZlcnNpb25YJG9iamVjdHNZJGFyY2hpdmVyVCR0b3AS
@@ -21,5 +23,7 @@
 	<string>Basic</string>
 	<key>type</key>
 	<string>Window Settings</string>
+	<key>UseTransparency</key>
+	<false/>
 </dict>
 </plist>
